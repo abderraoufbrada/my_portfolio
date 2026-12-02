@@ -379,6 +379,71 @@ footer {
   .lab-photo,.lab-photo img {min-height:240px}
   .gallery figure {height:145px}
 }
+
+/* ACTIVITY DETAILS */
+.activity-list {
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:14px;
+  margin-top:22px;
+}
+.activity-card {
+  padding:20px;
+  background:rgba(10,16,32,.72);
+  border:1px solid var(--line);
+}
+.activity-card h3 {
+  color:var(--acid);
+  font:600 17px var(--head);
+  margin:0 0 9px;
+}
+.activity-card p {
+  color:#b7c1d8;
+  margin:0;
+  font-size:14px;
+}
+.photo-grid {
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:14px;
+  margin-top:22px;
+}
+.photo-grid figure {
+  margin:0;
+  min-width:0;
+  background:var(--panel);
+  border:1px solid var(--line);
+  overflow:hidden;
+}
+.photo-grid figure img {
+  display:block;
+  width:100%;
+  height:230px;
+  object-fit:cover;
+  transition:transform .5s;
+}
+.photo-grid figure:hover img {transform:scale(1.035)}
+.photo-grid figcaption {
+  padding:11px 13px;
+  color:var(--mute);
+  font-size:12px;
+  line-height:1.5;
+}
+.photo-grid .wide {grid-column:1/-1}
+.photo-grid .wide img {height:300px}
+.section-kicker {
+  color:var(--acid);
+  font:500 12px var(--head);
+  letter-spacing:.16em;
+  text-transform:uppercase;
+  margin-bottom:10px;
+}
+@media(max-width:760px) {
+  .activity-list,.photo-grid {grid-template-columns:1fr}
+  .photo-grid .wide {grid-column:auto}
+  .photo-grid figure img,.photo-grid .wide img {height:210px}
+}
+
 </style>
 </head>
 
@@ -388,9 +453,9 @@ footer {
   <a class="logo" href="index.html">A. <span>BRADA</span></a>
   <nav>
     <a href="#introduction">Introduction</a>
-    <a href="#microelectronics">Microelectronics</a>
-    <a href="#photonics">Photonics</a>
-    <a href="#lasers">Lasers</a>
+    <a href="#fabrication">Fabrication</a>
+    <a href="#mems">MEMS Department</a>
+    <a href="#platform">Microfabrication</a>
     <a class="back" href="index.html#work">← Portfolio</a>
   </nav>
 </header>
@@ -398,24 +463,19 @@ footer {
 <main>
 
 <!-- MAGAZINE COVER -->
-
 <section class="cover">
-  <div class="eyebrow">Research visit / Algeria / CDTA</div>
-
+  <div class="eyebrow">Academic partnership / Research visit / Algeria</div>
   <h1>INSIDE<br>CDTA</h1>
-
-  <h2>Research Laboratories & Advanced Technologies</h2>
-
+  <h2>Microelectronics, MEMS & Characterization</h2>
   <p>
-    A closer look at the scientific environment,
-    research activities and technological platforms
-    of the Centre for the Development of Advanced Technologies.
+    Practical activities and laboratory visits at the Centre for the
+    Development of Advanced Technologies, exploring microfabrication,
+    semiconductor characterization and microsensor technologies.
   </p>
 
   <div class="cover-image">
-    <!-- Replace with your best CDTA laboratory photograph -->
-    <img src="more/cdta-cover.jpg"
-         alt="CDTA research laboratory">
+    <!-- Replace with your best photograph from CDTA -->
+    <img src="more/cdta-cover.jpg" alt="CDTA research and technology facilities">
     <div class="cover-caption">
       Centre for the Development of Advanced Technologies
     </div>
@@ -423,104 +483,38 @@ footer {
 </section>
 
 <!-- INTRODUCTION -->
-
 <section class="intro" id="introduction">
   <div>
     <div class="eyebrow">01 / The experience</div>
-    <h2>Beyond the classroom.</h2>
-
+    <h2>From academic concepts to laboratory practice.</h2>
     <p>
-      Visiting CDTA offered an opportunity to discover
-      the research environment behind advanced technologies
-      and to see how scientific concepts are developed
-      through experimental work and technological platforms.
+      Participated in practical activities at CDTA as part of an academic
+      partnership between my university and the research center. The activities
+      focused on microelectronics fabrication processes, semiconductor device
+      characterization and microsensor technologies.
     </p>
-
     <p>
-      The centre brings together different research fields,
-      including microelectronics, nanotechnology, optics,
-      photonics, laser technologies and robotics.
+      The experience provided an opportunity to observe laboratory procedures,
+      work with characterization techniques and discover the technological
+      platforms involved in the development of micro- and nanoscale devices.
     </p>
   </div>
 
   <div class="intro-note">
-    <strong>ABOUT CDTA</strong>
-    The Centre for the Development of Advanced Technologies
-    is a public scientific and technological institution
-    dedicated to scientific research, technological
-    innovation, development and training.
+    <strong>FOCUS AREAS</strong>
+    Microelectronics fabrication · Thin-film characterization · Electron
+    microscopy · MEMS sensors · Microfabrication technologies
   </div>
 </section>
 
-<!-- LAB 01 -->
-
-<section class="lab" id="microelectronics">
-
+<!-- SECTION 02: FABRICATION AND CHARACTERIZATION -->
+<section class="lab" id="fabrication">
   <div class="lab-heading">
     <div>
-      <div class="eyebrow">Research area / 01</div>
-      <h2>Microelectronics & Nanotechnology</h2>
+      <div class="eyebrow">Practical activities / 01</div>
+      <h2>Microelectronics Fabrication & Characterization</h2>
       <div class="lab-subtitle">
-        Semiconductor devices / Integrated circuits / MEMS
-      </div>
-    </div>
-    <div class="lab-number">01</div>
-  </div>
-
-  <div class="lab-layout">
-    <div class="lab-photo">
-      <!-- Replace with an actual microelectronics lab photo -->
-      <img src="more/cdta-microelectronics.jpg"
-           alt="Microelectronics research laboratory">
-    </div>
-
-    <div class="lab-description">
-      <h3>Engineering at the microscopic scale</h3>
-
-      <p>
-        This research area focuses on the design,
-        fabrication and characterization of electronic
-        devices and integrated circuits.
-      </p>
-
-      <p>
-        Its activities include semiconductor device
-        characterization, analog and RF integrated circuits,
-        VLSI design, MEMS and sensor microsystems.
-      </p>
-
-      <div class="topics">
-        <span>Semiconductors</span>
-        <span>MEMS</span>
-        <span>RF Circuits</span>
-        <span>Sensors</span>
-        <span>VLSI</span>
-      </div>
-    </div>
-  </div>
-
-  <div class="gallery">
-    <figure>
-      <img src="more/cdta-cleanroom.jpg"
-           alt="Microfabrication cleanroom">
-    </figure>
-    <figure>
-      <img src="more/cdta-characterization.jpg"
-           alt="Electrical characterization equipment">
-    </figure>
-  </div>
-</section>
-
-<!-- LAB 02 -->
-
-<section class="lab" id="photonics">
-
-  <div class="lab-heading">
-    <div>
-      <div class="eyebrow">Research area / 02</div>
-      <h2>Optics & Photonics</h2>
-      <div class="lab-subtitle">
-        Light / Optical systems / Photonic devices
+        Thin films / Electron microscopy / Semiconductor devices
       </div>
     </div>
     <div class="lab-number">02</div>
@@ -528,44 +522,82 @@ footer {
 
   <div class="lab-layout">
     <div class="lab-photo">
-      <img src="more/cdta-photonics.jpg"
-           alt="Optics and photonics laboratory">
+      <!-- Replace with a photograph from the fabrication or characterization laboratories -->
+      <img src="more/cdta-fabrication-lab.jpg"
+           alt="Microelectronics fabrication and characterization laboratory">
     </div>
 
     <div class="lab-description">
-      <h3>Exploring the science of light</h3>
-
+      <h3>Processes and techniques at the micro- and nanoscale</h3>
       <p>
-        Research in optics and photonics involves the
-        study and development of optical systems,
-        light-based technologies and photonic devices.
+        Practical exposure to thin-film deposition and material
+        characterization techniques used in microelectronics and semiconductor
+        research.
       </p>
-
       <p>
-        These technologies have applications in sensing,
-        measurement, imaging and advanced instrumentation.
+        The activities introduced different methods for examining surface
+        morphology, nanoscale structure, film thickness and optical properties.
       </p>
-
       <div class="topics">
-        <span>Optical Systems</span>
-        <span>Photonics</span>
-        <span>Light</span>
-        <span>Optical Sensing</span>
+        <span>Thin Films</span>
+        <span>Semiconductors</span>
+        <span>Microscopy</span>
+        <span>Characterization</span>
       </div>
     </div>
   </div>
+
+  <div class="activity-list">
+    <article class="activity-card">
+      <h3>Physical Vapor Deposition (PVD)</h3>
+      <p>Practical activities involving thin-film deposition.</p>
+    </article>
+    <article class="activity-card">
+      <h3>Scanning Electron Microscopy (SEM)</h3>
+      <p>Surface morphology and microstructure characterization.</p>
+    </article>
+    <article class="activity-card">
+      <h3>Transmission Electron Microscopy (TEM)</h3>
+      <p>Nanoscale imaging and structural characterization.</p>
+    </article>
+    <article class="activity-card">
+      <h3>Filmetrics Characterization</h3>
+      <p>Thin-film thickness measurement and optical characterization.</p>
+    </article>
+  </div>
+
+  <div class="photo-grid">
+    <figure>
+      <img src="more/cdta-pvd.jpg" alt="Physical vapor deposition equipment">
+      <figcaption>Physical Vapor Deposition — thin-film deposition activity</figcaption>
+    </figure>
+    <figure>
+      <img src="more/cdta-sem.jpg" alt="Scanning electron microscope">
+      <figcaption>Scanning Electron Microscopy — surface and microstructure analysis</figcaption>
+    </figure>
+    <figure>
+      <img src="more/cdta-tem.jpg" alt="Transmission electron microscope">
+      <figcaption>Transmission Electron Microscopy — nanoscale imaging</figcaption>
+    </figure>
+    <figure>
+      <img src="more/cdta-filmetrics.jpg" alt="Filmetrics thin-film measurement equipment">
+      <figcaption>Filmetrics — thin-film thickness and optical characterization</figcaption>
+    </figure>
+    <figure class="wide">
+      <img src="more/cdta-cleanroom.jpg" alt="Microelectronics cleanroom facilities">
+      <figcaption>Cleanroom visit — introduction to controlled-environment microfabrication facilities</figcaption>
+    </figure>
+  </div>
 </section>
 
-<!-- LAB 03 -->
-
-<section class="lab" id="lasers">
-
+<!-- SECTION 03: MEMS DEPARTMENT -->
+<section class="lab" id="mems">
   <div class="lab-heading">
     <div>
-      <div class="eyebrow">Research area / 03</div>
-      <h2>Ionized Media & Lasers</h2>
+      <div class="eyebrow">Practical activities / 02</div>
+      <h2>MEMS Department & Sensor Characterization</h2>
       <div class="lab-subtitle">
-        Plasma physics / Laser technologies / Materials
+        Gas sensing / Microheaters / Ion-selective electrodes
       </div>
     </div>
     <div class="lab-number">03</div>
@@ -573,45 +605,70 @@ footer {
 
   <div class="lab-layout">
     <div class="lab-photo">
-      <img src="more/cdta-lasers.jpg"
-           alt="Laser research laboratory">
+      <!-- Replace with a photograph from the MEMS department -->
+      <img src="more/cdta-mems-department.jpg"
+           alt="MEMS department laboratory">
     </div>
 
     <div class="lab-description">
-      <h3>Interaction between light and matter</h3>
-
+      <h3>Characterizing microsensors and their components</h3>
       <p>
-        This research field investigates laser systems,
-        plasma diagnostics and the interaction of laser
-        radiation with materials.
+        Practical activities in the MEMS department focused on sensor
+        characterization and the study of the electrical and thermal behavior
+        of microsensor components.
       </p>
-
       <p>
-        Research activities also include material
-        synthesis, physicochemical characterization
-        and laser-based material processing.
+        The activities included a look at a commercial gas sensor, a platinum
+        microheater and a chloride ion-selective electrode.
       </p>
-
       <div class="topics">
-        <span>Laser Systems</span>
-        <span>Plasma</span>
-        <span>Materials Science</span>
-        <span>LIBS</span>
+        <span>MEMS</span>
+        <span>Gas Sensors</span>
+        <span>Microheaters</span>
+        <span>Electrochemical Sensors</span>
       </div>
     </div>
   </div>
+
+  <div class="activity-list">
+    <article class="activity-card">
+      <h3>MQ-2 Gas Sensor</h3>
+      <p>Characterization of an MQ-2 gas sensor.</p>
+    </article>
+    <article class="activity-card">
+      <h3>Platinum Microheater</h3>
+      <p>Electrical and thermal characterization of a platinum microheater.</p>
+    </article>
+    <article class="activity-card">
+      <h3>Chloride Ion-Selective Electrode</h3>
+      <p>Practical exposure to a chloride ion-selective electrode.</p>
+    </article>
+  </div>
+
+  <div class="photo-grid">
+    <figure>
+      <img src="more/cdta-mq2-sensor.jpg" alt="MQ-2 gas sensor characterization">
+      <figcaption>MQ-2 gas sensor — characterization activity</figcaption>
+    </figure>
+    <figure>
+      <img src="more/cdta-platinum-microheater.jpg" alt="Platinum microheater">
+      <figcaption>Platinum microheater — electrical and thermal characterization</figcaption>
+    </figure>
+    <figure class="wide">
+      <img src="more/cdta-chloride-electrode.jpg" alt="Chloride ion-selective electrode">
+      <figcaption>Chloride ion-selective electrode — practical activity in the MEMS department</figcaption>
+    </figure>
+  </div>
 </section>
 
-<!-- LAB 04 -->
-
-<section class="lab" id="robotics">
-
+<!-- SECTION 04: MICROFABRICATION PLATFORM -->
+<section class="lab" id="platform">
   <div class="lab-heading">
     <div>
-      <div class="eyebrow">Research area / 04</div>
-      <h2>Robotics & Industrial Automation</h2>
+      <div class="eyebrow">Research visit / 03</div>
+      <h2>Microfabrication Technology Platform</h2>
       <div class="lab-subtitle">
-        Control / Embedded Systems / Automation
+        Facilities / Process infrastructure / Device fabrication
       </div>
     </div>
     <div class="lab-number">04</div>
@@ -619,59 +676,63 @@ footer {
 
   <div class="lab-layout">
     <div class="lab-photo">
-      <img src="more/cdta-robotics.jpg"
-           alt="Robotics research environment">
+      <!-- Replace with a photograph of the platform or its facilities -->
+      <img src="more/cdta-microfabrication-platform.jpg"
+           alt="Microfabrication technology platform">
     </div>
 
     <div class="lab-description">
-      <h3>From intelligent systems to real applications</h3>
-
+      <h3>A closer look at microfabrication facilities</h3>
       <p>
-        Research activities cover robotics, autonomous
-        navigation, dynamic system control and automated
-        production systems.
+        Visit to the Microfabrication Technology Platform to discover its
+        facilities and the technological environment used for the fabrication
+        of micro- and nanoscale devices.
       </p>
-
       <p>
-        These fields combine mechanical systems,
-        electronics, embedded computing and control
-        engineering.
+        The visit complemented the practical activities by connecting
+        characterization techniques with the facilities and processes involved
+        in device fabrication.
       </p>
-
       <div class="topics">
-        <span>Robotics</span>
-        <span>Automation</span>
-        <span>Embedded Systems</span>
-        <span>Control</span>
+        <span>Microfabrication</span>
+        <span>Cleanroom Facilities</span>
+        <span>Device Technology</span>
       </div>
     </div>
+  </div>
+
+  <div class="photo-grid">
+    <figure class="wide">
+      <img src="more/cdta-platform-visit.jpg" alt="Visit to the Microfabrication Technology Platform">
+      <figcaption>Visit to the Microfabrication Technology Platform</figcaption>
+    </figure>
+    <figure>
+      <img src="more/cdta-platform-equipment.jpg" alt="Equipment at the microfabrication platform">
+      <figcaption>Microfabrication platform — equipment and facilities</figcaption>
+    </figure>
+    <figure>
+      <img src="more/cdta-platform-cleanroom.jpg" alt="Cleanroom at the microfabrication platform">
+      <figcaption>Microfabrication platform — cleanroom environment</figcaption>
+    </figure>
   </div>
 </section>
 
 <!-- CONCLUSION -->
-
 <section class="quote">
   <div class="eyebrow">A research perspective</div>
-
   <p>
-    "Understanding technology is not only about
-    studying how it works, but also about seeing
-    <span>how it is developed.</span>"
+    "A closer connection between <span>understanding devices</span>
+    and the processes used to fabricate and characterize them."
   </p>
-
-  <small>ABDERraouf BRADA / CDTA RESEARCH VISIT</small>
-
+  <small>ABDERRAOUF BRADA / CDTA ACADEMIC ACTIVITIES</small>
   <br>
-
-  <a class="site-link" href="index.html#work">
-    ← Back to my portfolio
-  </a>
+  <a class="site-link" href="index.html#work">← Back to my portfolio</a>
 </section>
 
 </main>
 
 <footer>
-  © 2026 Abderraouf Brada · CDTA Research Visit
+  © 2026 Abderraouf Brada · CDTA Academic Activities
 </footer>
 
 </body>
